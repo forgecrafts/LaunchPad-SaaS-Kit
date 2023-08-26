@@ -15,7 +15,6 @@
 
 	const fieldError = (liveForm, name: String) => {
 		let errors = liveForm?.errorFields ?? []
-		console.log('asdf')
 		return errors.includes(name)
 	}
 
